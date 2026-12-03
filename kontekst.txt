@@ -1,0 +1,37 @@
+## Opis projektu
+
+AI Compliance Manager to aplikacja webowa wspierająca organizacje w ocenie potencjalnych obowiązków prawnych związanych z wdrażaniem systemów sztucznej inteligencji (AI), w szczególności wynikających z AI Act oraz RODO.
+
+Użytkownik może dodawać systemy AI wykorzystywane lub planowane do wdrożenia w organizacji, opisując ich przeznaczenie, sposób działania, wykorzystywane dane oraz obszar zastosowania.
+
+Aplikacja analizuje wprowadzone informacje, wykorzystując autorską ontologię OWL 2, mechanizm wnioskowania oraz logikę biznesową. Na tej podstawie identyfikuje potencjalną kategorię ryzyka systemu, powiązane regulacje prawne oraz wymagania i obowiązki, które organizacja powinna zweryfikować lub spełnić.
+
+Aplikacja umożliwia również przeglądanie ontologii, jej klas, właściwości i relacji oraz eksplorowanie wiedzy dotyczącej regulacji prawnych i systemów AI.
+
+## Technologie
+
+- Frontend: React, Vite, TypeScript.
+- Backend: C#, ASP.NET Core Web API (REST).
+- Baza danych: PostgreSQL.
+- ORM: Entity Framework Core.
+- Ontologia: OWL 2, RDF.
+- Tworzenie ontologii: Protégé.
+- Obsługa RDF/OWL i SPARQL: dotNetRDF.
+- Wnioskowanie: dotNetRDF (w zakresie obsługiwanych reguł RDFS/OWL), uzupełnione własną logiką biznesową w C#.
+- Pełniejsze wnioskowanie OWL 2 DL, jeśli będzie wymagane: HermiT uruchamiany jako proces zewnętrzny.
+- Komunikacja: REST API oraz JSON.
+- Konteneryzacja: Docker Compose.
+
+## Architektura
+
+Projekt wykorzystuje architekturę warstwową. Cała logika backendowa znajduje się w jednym rozwiązaniu ASP.NET Core. Backend odpowiada za komunikację z PostgreSQL, obsługę ontologii OWL, analizę danych oraz generowanie wyników.
+
+Ontologia jest przechowywana w plikach OWL i stanowi bazę wiedzy opisującą systemy AI, regulacje prawne, kategorie ryzyka, obowiązki oraz zależności między nimi.
+
+PostgreSQL przechowuje dane operacyjne aplikacji, takie jak organizacje, systemy AI, historia analiz i wygenerowane wyniki.
+
+## Główny cel
+
+Stworzenie narzędzia, które pozwala organizacji odpowiedzieć na pytanie: jakie potencjalne wymagania prawne i obowiązki należy uwzględnić przed wdrożeniem konkretnego systemu AI?
+
+Wyniki analiz mają charakter informacyjny i wspomagający. Aplikacja nie zastępuje profesjonalnej oceny prawnej ani formalnej oceny zgodności systemu AI.

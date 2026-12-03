@@ -1,0 +1,6 @@
+@ontology_backend_HostAddress = http://localhost:5092
+
+GET {{ontology_backend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

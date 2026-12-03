@@ -1,0 +1,13 @@
+## BACKEND
+
+Npgsql.EntityFrameworkCore.PostgreSQL 10.0.4
+Microsoft.EntityFrameworkCore.Design 10.0.15
+dotNetRDF 3.5.2
+Swashbuckle.AspNetCore 10.3.1
+Microsoft.EntityFrameworkCore.Tools 11.0.0
+AngleSharp 1.11.0
+
+## COMMANDS
+
+npm run dev
+dotnet run
